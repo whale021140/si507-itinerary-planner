@@ -1,0 +1,93 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "typeLabel",
+   "coord"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q965251"
+    },
+    "typeLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "organization"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-87.6316 41.8785)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q965251"
+    },
+    "typeLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Federal Reserve Bank"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-87.6316 41.8785)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q239303"
+    },
+    "typeLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "nonprofit organization"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-87.623888888 41.879444444)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q239303"
+    },
+    "typeLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "educational institution"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-87.623888888 41.879444444)"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q239303"
+    },
+    "typeLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "art museum"
+    },
+    "coord": {
+     "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+     "type": "literal",
+     "value": "Point(-87.623888888 41.879444444)"
+    }
+   }
+  ]
+ }
+}

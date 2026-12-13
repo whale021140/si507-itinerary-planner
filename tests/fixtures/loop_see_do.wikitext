@@ -1,0 +1,396 @@
+==See==
+===Itineraries===
+*The [[Loop Art Tour]] will take you down the Loop's main roads through Millennium Park and the downtown city plazas, all in the name of art.
+*[[Along the Magnificent Mile]] is a one day and night itinerary that connects the Loop with the [[Chicago/Near North|Near North]] for shopping, food, skyscrapers, parks, and amazing views of Chicago from high and low.
+
+===Museums and galleries===
+* {{see
+| name=Art Institute of Chicago | alt= | url=http://www.artic.edu/ | email=
+| address=111 S Michigan Ave | lat=41.879444 | long=-87.623889 | directions=Adams/Wabash CTA
+| phone=+1-312-443-3600 | tollfree=
+| hours=10:30AM-5PM, Thu to 8PM; closed Thanksgiving, Christmas Day, New Year's Day | price=$32 adult, $26 children over 13 and seniors, free children 13 and under; free to Illinois residents Th after 5PM
+| wikipedia=Art Institute of Chicago | image=Art-institute-of-chicago-in-chicago-ill-usa.jpg | wikidata=Q239303
+| lastedit=2018-10-28
+| content=One of the premier museums in the U.S. — and with the opening of the sensational new '''Modern Wing''', it's one of the largest, too. Set aside a whole day and arrive early! Iconic pieces on display include "American Gothic" by Grant Wood (the stoic farm couple), "Nighthawks" by Edward Hopper (the late-night diner), Georges Seurat's pointillist masterpiece "Sunday Afternoon on the Island of La Grande Jatte". The Art Institute also boasts the world's best collection of Impressionist painting outside of France. But there's a lot more to discover, including a great selection of early 20th-century painting, architecture, and photography, as well as archaeological finds covering 5,000 years of art and cultural history.
+}}
+* {{see
+| name=Federal Reserve Bank Money Museum | alt= | url=https://www.chicagofed.org/education/money-museum/index | email=
+| address=230 S LaSalle St | lat=41.8785 | long=-87.6316 | directions=LaSalle/Van Buren CTA
+| phone=+1-312-322-2400 | tollfree=
+| hours=Mon-Fri 8:30AM-5PM, except bank holidays | price=Free
+| wikipedia=Federal Reserve Bank of Chicago | image=Federal reserve bank of chicago.jpg | wikidata=Q965251
+| content=Currency wonks can study various denominations and practice counterfeit detections. Guided tours every day at 1PM.
+}}
+* {{see
+| name=Museum of Contemporary Photography | alt= | url=http://www.mocp.org/ | email=
+| address=600 S Michigan Ave | lat=41.8742 | long=-87.6244 | directions=State/Van Buren CTA
+| phone=+1-302-369-7104 | tollfree= | fax=
+| hours=Mon-Sat 10AM-5PM, Thu 10AM-8PM, Sun noon-5PM | price=Free
+| wikipedia=Museum of Contemporary Photography | image=Mocp exterior.JPG | wikidata=Q3328434
+| content=A stimulating and innovative forum for the collection, creation, and examination of contemporary image-making in its camera tradition and in its expanded vocabulary of digital processes. Affiliated with Columbia College Chicago.
+}}
+* {{see
+| name=Spertus Institute | alt= | url=http://www.spertus.edu | email=
+| address=610 S Michigan Ave | lat=41.874 | long=-87.6247 | directions=
+| phone=+1-312-322-1700 | tollfree= | fax=
+| hours=Sun-Thu 10AM-5PM | price=Free
+| wikipedia=Spertus Institute for Jewish Learning and Leadership | image=Spertus1.jpg | wikidata=Q2896792
+| content=A museum dedicated to Jewish culture and learning, in a dramatic, newly remodeled facility. There's a children's center, which promises hands-on exhibits, and a regular slate of exhibits and events on Jewish art, culture, and social issues, with points given for range that includes the Israeli-Palestinian Comedy Tour ''and'' lectures on Jewish-Catholic relations. The '''Asher Library''', also on-site, keeps different hours (Su-Th afternoons).
+}}
+* {{see
+| name=Chicago Architecture Center | alt= | url=http://www.architecture.org/ | email=info@architecture.org
+| address=111 E Wacker Dr | lat=41.888101 | long=-87.623424 | directions=
+| phone=+1 (312) 922-8687 | tollfree=
+| hours=9:30AM–5PM | price=General: $15, Student (with ID): $8, Children under 5: Free
+| lastedit=2020-03-21
+| content=Nonprofit promoting the city's built environment through tours, exhibitions & events.
+}}
+
+===Parks and monuments===
+[[File:Millennium Park 2.jpg|thumb|300px|Pritzker Pavilion, Millennium Park]]
+* {{see | name=Grant Park | alt= | url=http://www.chicagoparkdistrict.com/parks/grant-park/ | email= | address=On the east side of Michigan Ave between Lake Shore Dr and Columbus Dr | lat=41.876 | long=-87.6189 | directions= | phone=+1-312-742-7649 | tollfree= | fax= | hours=6AM-11PM daily | price=Entrance to the park and most events & festivals is generally free, although some concerts do have an admission charge; in that case, admission to other areas of the park is still free | wikipedia=Grant Park (Chicago) | image=Buckingham Fountain Chicago.jpg | wikidata=Q159085 | content=Right at the center of Chicago, this has been a park space for almost the entire history of the city. Most citywide events and festivals (see [[Chicago#Events & Festivals|below]]) are held in Grant Park and the '''Petrillo Bandshell'''. The centerpiece of the park is '''Buckingham Fountain''' (10AM-11PM), which is sometimes accompanied by music and colored lights (8-11PM, May-Sep). There are also tennis courts, softball fields, and a walking trail near the lake. Millennium Park is to the north and the [[Chicago/Near South|Museum Campus]] is to the south, so there is a large area to wander.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+[[File:Cloud Gate.JPG|thumb|300px|Cloud Gate, Millennium Park]]
+* {{see
+| name=Millennium Park | alt= | url=https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html | email=
+| address=On the E side of Michigan Ave btwn Randolph St and the Art Institute | lat=41.882708 | long=-87.622667 | directions=
+| phone=+1-312-742-1168 | tollfree=
+| hours=6AM-11PM daily | price=Free
+| wikipedia=Millennium Park | image=2005-10-13 2880x1920 chicago above millennium park.jpg | wikidata=Q1130516
+| lastedit=2019-03-18
+| content=Long before it opened, Millennium Park had become notorious for delays and cost-overruns, missing its titular date by a wide margin. However, when it was finally finished in 2004, the biggest shock of all came when it turned out to be quite nice. Aside from plenty of grass and open space, it has modern sculptures in steel and glass, including Chicago's newest must-photo for visitors, '''The Bean''' (properly known as '''Cloud Gate'''), and the Frank Gehry-designed '''Pritzker Pavilion''' for outdoor concerts. Kids will love getting wet in the '''Crown Fountain''' (mid-April to the end of summer) at Michigan and Monroe, in which the giant projected faces of Chicago residents spit water into a shallow reflecting pool where everyone is welcome to splash around. Look for tents offering guides to the park near the entrances at Randolph and/or Washington. From mid-November to early March there is an ice skating rink open to the public (weather permitting) on Michigan Avenue between Washington and Madison Streets. The McCormick Tribune Ice Rink opens at noon on weekdays and 10AM on Saturdays and Sundays with free admission (skate rental is $12, locker rental is $1).
+}}
+* {{see
+| name=Vietnam Veterans Memorial | alt= | url= | email=
+| address=2 E Wacker Dr | lat=41.88706 | long=-87.62714 | directions=between Wabash Ave and State St
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Vietnam Veterans Memorial (Chicago) | image=Chicago,_June_2015_-_126.jpg | wikidata=Q29347189
+| lastedit=2018-06-30
+| content=Designed in coordination with the National Vietnam Veterans Art Museum in the [[Chicago/Near South|Near South]], this waterfront plaza features a timeline from the war, a list of Illinois veterans who were killed in action, and a nice vantage point toward a few iconic buildings down the river. After crossing over the river from the [[Chicago/Near North|Near North]], turn and take the stairs down to the lower level.
+}}
+* {{see
+| name=Maggie Daley Park | alt= | url=http://maggiedaleypark.com/ | email=
+| address= | lat=41.8842 | long=-87.6191 | directions=
+| phone= | tollfree=
+| hours= | price=Free (charges for some attractions)
+| wikipedia=Maggie Daley Park | wikidata=Q17080119
+| lastedit=2021-05-09
+| content={{acre|20}} public park, opened in 2014. There is an ice skating ribbon, which is used for rollerblading in summer, a climbing wall and a 3 acre play garden.
+}}
+
+===Visitor centers===
+* {{see
+| name=Chicago Cultural Center | alt= | url=https://www.chicago.gov/city/en/depts/dca/supp_info/chicago_culturalcenter.html | email=
+| address=78 E Washington St | lat=41.883889 | long=-87.625006 | directions=
+| phone=+1-312-744-6630 | tollfree=
+| hours=Mon-Fri 10AM-7PM, Sat-Sun 10AM-5PM, closed holidays | price=Free
+| wikipedia=Chicago Cultural Center | image=Chicago Cultural Center.jpg | wikidata=Q2398614
+| lastedit=2019-03-18
+| content=Built in 1897 as Chicago's first public library, the building now houses the city's Visitor Information Center, galleries, and exhibit halls. Worth a visit to see the beautiful interior — the ceiling of Preston Bradley Hall includes a 38-foot Tiffany glass dome, and the north wing includes the impressive Grand Army of the Republic Rotunda. Of late, amid various city-approved art and music events, some surprisingly good theater has been performed here.
+}}
+* {{see | name=Chicago Mercantile Exchange Visitors Center | alt= | url=http://cmegroup.com/company/visit/ | email= | address=20 S Wacker Dr | lat=41.8812 | long=-87.6375 | directions=Washington/Wells CTA | phone=+1-312-454-5326 | tollfree= | fax= | hours=Mon-Fri 8AM-4:30PM | price=Free | wikipedia=Chicago Mercantile Exchange | image=Cme building aerial view.jpg | wikidata=Q1071967 | content=The 4th Floor Visitor Gallery is temporarily closed.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{see
+| name=The Skydeck | alt= | url=https://theskydeck.com/ | email=
+| address=233 S Wacker Dr | lat=41.878611 | long=-87.635833 | directions=Quincy/Wells CTA
+| phone=+1-312-875-9447 | tollfree= | fax=
+| hours=Apr-Sep 9AM-10PM, Oct-Mar 10AM-8PM; open every day of the year, including holidays | price=$22, $11 children; express line tickets $30
+| wikipedia=Willis Tower | image=Sears Tower ss.jpg | wikidata=Q29294
+| content=Once the tallest building in the world, the '''Sears Tower''' (officially renamed the '''Willis Tower''') now has to settle for second-highest in the Americas alone, behind [[New York City]]'s One World Trade Center (and even those are after a semantic battle with [[Toronto]] and the CN Tower). The Hancock Observatory (see [[Chicago/Near North|Near North]]) has a nicer view of the city, but the Sears Tower offers an incredible view of its own from "The Ledge", which lets visitors walk out in a transparent balcony suspended 1,353 feet above the street. To avoid the crowds, visit after 4PM.
+}}
+
+===Architecture===
+[[File:Auditoriumchicago.jpg|thumb|300px|The Auditorium Theater]]
+Most of these buildings are not fully open to the public, although some may be accessible through tours by the Chicago Architecture Foundation. Security procedures will, of course, vary. For some, you won't be able to make it past the lobby; for others, a purposeful stride can take you anywhere you want to go.
+
+* {{see
+| name=Chicago Architecture Foundation | alt= | url=http://architecture.org/ | email=
+| address=224 S Michigan Ave | lat=41.878537 | long=-87.624845 | directions=
+| phone=+1-312-922-3432 | tollfree= | fax=
+| hours=Sat-Thu 9AM-6:30PM, Fri 9:30AM-7PM | price=
+| wikipedia=Chicago Architecture Foundation | wikidata=Q2963292
+| content=Runs numerous river cruises and themed architecture walks covering the Loop and other parts of the city, with offerings suitable for general audiences and people with specific interests. There are some small, informative exhibits inside their 224 S Michigan headquarters and a gift shop. Walking tours are usually $15, $12 for students/seniors.
+}}
+
+====Buildings====
+Some of Chicago's greatest buildings, like the Chicago Board of Trade and the Auditorium Theatre, have major attractions inside to draw the appreciative eyes of visitors. Many other masterworks, though, don't have a specific attraction associated with them, so you'll have to seek them out.
+[[File:Carbide&CarbonBuildingTop-01.jpg|thumb|Carbide & Carbon Building]]
+* {{see
+| name=Carbide and Carbon Building | alt=Burnham Brothers, 1929 | url= | email=
+| address=230 N Michigan Ave | lat=41.8866 | long=-87.6249 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Carbide & Carbon Building | image=Carbide-and-Carbon-Building-01.jpg | wikidata=Q1925179
+| content=A beautiful Art Deco tower covered in dark green terra cotta and adorned with a gold terra cotta leaf at the pinnacle. It is rumored that the architects (the sons of city planner Daniel Burnham) intended the building to resemble a bottle of champagne. It's in great condition today, and can be visited through one of the bars in the lobby of the hotel inside.
+}}
+* {{see
+| name=Federal Center | alt=van der Rohe, 1964/1975 | url= | email=
+| address=219/230 S Dearborn St | lat=41.8784 | long=-87.6299 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Kluczynski Federal Building | image=Kluczynski Federal Building.jpg | wikidata=Q2058889
+| content=This plaza includes Mies' Dirksen Federal Building and Kluczynski Federal Building (built eleven years apart), with a low-rise post office enveloped in their sleek black lines. But the buildings are not quite as famous as the gigantic red constructivist flamingo statue by Alexander Calder in the plaza in front of the post office. An adventurous raccoon may have set a raccoon world climbing record by reaching the scaffolding on the 36th floor in 2006.
+}}
+* {{see
+| name=The Fine Arts Building | alt=Beman, 1885 | url= | email=
+| address=412 S Michigan Ave | lat=41.876444 | long=-87.624611 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Fine Arts Building (Chicago) | image=Fine Arts Building 410 South Michigan Avenue.jpg | wikidata=Q5450045
+| content=A Michigan Avenue charmer built in 1884-85 whose worn stone walls looks even older. Even though few artists could afford to keep studios on Michigan Avenue these days, it still has a creative air, thanks to the fanciful carvings on the walls.
+}}
+* {{see
+| name=The Gage Group | alt=Sullivan/Holabird & Roche, 1898-1902 | url= | email=
+| address=18-30 S Michigan Ave | lat=41.881211 | long=-87.636947 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Gage Group Buildings | wikidata=Q3094314
+| content=Louis Sullivan designed the northernmost (18) of the three buildings here, and the team of Holabird & Roche added the next two (24 & 30). The roots of Mies-style modernism are easily apparent in the immaculate proportions here, although Sullivan's piers overflow like water-pipes with ornament at the top, and Holabird & Roche's two make an interesting contrast with the master.
+}}
+* {{see
+| name=The Haskell Building | alt=Van Osdel, 1877 | url= | email=
+| address=18 S Wabash Ave | lat=41.8814 | long=-87.6267 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Designed by John Mills van Osdel, the city's first accredited architect after the Chicago Fire, this four-story building is one of the oldest in the Loop. The two bottom floors were remodeled by Louis Sullivan in 1896, adding some interesting cast-iron designs for its use as a department store.
+}}
+* {{see
+| name=The Jewelers' Building | alt=Adler & Sullivan, 1882 | url= | email=
+| address=15-17 S Wabash Ave | lat=41.881389 | long=-87.625836 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Jewelers Building (1882) | wikidata=Q6189527
+| content=Louis Sullivan was only a draftsman at the time this was built, but there are some interesting designs nestled into expressive façade and the classic, powerful masonry walls.
+}}
+* {{see
+| name=Marquette Building | alt=Holabird & Roche, 1894 | url= | email=
+| address=140 S Dearborn | lat=41.8795 | long=-87.630069 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Marquette Building (Chicago) | wikidata=Q6772574
+| content=It's partially obscured by renovations, but this first-wave skyscraper still makes an immediate contrast with the modern Federal Center across the street. The lobby is decorated with Tiffany mosaics and bronze carvings of Pere Marquette, an early French explorer. There is plenty of first-floor retail to allow trips inside.
+}}
+* {{see
+| name=Monadnock Building | alt=Burnham & Root, 1891 | url= | email=
+| address=53 W Jackson Blvd | lat=41.878008 | long=-87.629444 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Monadnock Building | image=Monadnock.jpg | wikidata=Q1199833
+| content=Named appropriately for a mountain in [[New Hampshire]], the Monadnock was the last tall building to be supported by its own walls (not a metal frame, although the 1893 addition by Holabird & Roche does use one). It's a masterpiece of simplicity and power in form. The block-long hallway that serves as a lobby has incredible ambiance: it's always kept at a level of brightness that suggests gas lamps, and the small stores on the first floor (a coffee shop, a shoe-shine, a restaurant) are all turn-of-the-century tile-and-polish.
+}}
+* {{see
+| name=The Reliance Building | alt=Root/Atwood, 1890/1895 | url= | email=
+| address=36 N State St | lat=41.882778 | long=-87.627778 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Reliance Building | image=Reliance Building, Chicago, Illinois (November 2005).jpg | wikidata=Q786387
+| content=A then-unprecedented amount of glass was used in this early skyscraper, bewildering a public still used to masonry walls. Note the difference between the first two floors and the ones above: hold-outs among the previous building's tenants forced developers to build the foundation and the first two floors ''under'' the top three floors from the old building, and then knock off the top three when their leases had expired. It was restored when it became the Hotel Burnham (see [[Chicago/Loop#Sleep|below]]) in 1999, and can be explored with a stop at the Atwood Cafe (also [[Chicago/Loop#Eat|below]]).
+}}
+* {{see
+| name=The Rookery | alt=Burnham & Root, 1888 | url=https://www.therookerybuilding.com/ | email=
+| address=209 S LaSalle St | lat=41.879075 | long=-87.632106 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Rookery Building | image=1891 Rookery building.jpg | wikidata=Q3441853
+| lastedit=2019-03-18
+| content=The Rookery is gorgeous to the point of absurdity, with delight to be found in details in the rustic lower walls and the triumphant upper walls. (Note the helpful street names carved in the corners.) Named for pigeons' habit of roosting in the then-new skyscrapers, this was the first Loop building to be granted preservation status in 1972. The lobby was remodeled in 1907 by ''enfant terrible'' Frank Lloyd Wright, adding his own touch to the interior.
+}}
+
+====Skyline====
+[[File:View from the Sears Tower 3.jpg|thumb|300px|View from Sears Tower Skydeck]]
+Other buildings, however, you will not need to seek out — Chicago's tallest skyscrapers are attractions for anyone who happens to look up! For more information about the many buildings that make up the skyline and where best to view them, be sure to check out the [[Chicago skyline guide]].
+
+* {{see
+| name=311 S Wacker Dr | alt= | url= | email=
+| address= | lat=41.877778 | long=-87.635556 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=311 South Wacker Drive | image=311 South Wacker Drive 060528.jpg | wikidata=Q224563
+| content=961 ft. For a time this was the tallest building in the world without an official name, although locals know exactly what to call it: The White Castle Building. It is distinctive for its "crown," which is brightly illuminated at night. If you are nearby, head into its lobby to see its enormous indoor garden and fountain.
+}}
+* {{see
+| name=Aon Center | alt= | url= | email=
+| address=200 E Randolph St | lat=41.885278 | long=-87.621389 | directions=
+| phone= | tollfree=
+| hours= | price=
+| wikipedia=Aon Center (Chicago) | image=2006-06-07 840x1500 chicago aon building.jpg | wikidata=Q271695
+| content=1136&nbsp;ft. Built as the Standard Oil Building, the Aon Center is America's sixth tallest building from base to roof, after the Empire State Building in [[New York City]], and fifteenth tallest in the world by architectural detail. It was built in 1972 by architect Edward Stone and initially was faced with marble, but the windy city began to blow the marble off the sides of the building. The entire building had to be refaced with granite — a costly job at one-half of the entire building costs! A walk around the base can be particularly gratifying to admire the uninterrupted views straight up the shear walls and the "musical sculptures.".
+}}
+* {{see
+| name=Aqua | alt= | url= | email=
+| address=225 N Columbus Dr | lat=41.886497 | long=-87.619711 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Aqua (skyscraper) | image=Aqua8april09.jpeg | wikidata=Q622895
+| content=823 ft. The biggest American project ever to be headed by a woman, Jeanne Gang's skyscraper was named the world's best new building by Emporis when it opened in 2009 (four spots ahead of the Trump Tower across the river). Its most distinguishing feature is its series of undulating balconies, which extend as far as twelve feet from the building's walls, giving the building a surreal "rippling" effect. It uses an unforgettable curtain wall that compliments wavy balconies. Though impressive from any angle, it's best viewed relative to the water — either from a boat tour or the riverwalk over in the [[Chicago/Near North|Near North]].
+}}
+* {{see
+| name=AT&T Corporate Center | alt= | url= | email=
+| address=227 W Monroe St | lat=41.880681 | long=-87.634184 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Franklin Center (Chicago) | image=20120929 Franklin Center.JPG | wikidata=Q298584
+| content=1007&nbsp;ft. Built by Adrian Smith in 1989, the granite-clad AT&T Corporate Center is one of the city's more distinctive skyscrapers for its massive size, spiked roof pinnacles, and a style evocative of both Gothic and Japanese architectural styles. It's not well-known, but it is the eighth tallest building in the U.S.
+}}
+* {{see
+| name=Chase Tower | alt= | url= | email=
+| address=21 S Clark St | lat=41.881536 | long=-87.630353 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Chase Tower (Chicago) | image=Chase Tower, Chicago.jpg | wikidata=Q291304
+| content=850&nbsp;ft. Located at the exact center of CTA's Loop transit system, this building is distinctive for its vertical curve. It has been renamed for each of the successive banks that have bought out its previous tenants — for example, it was the BankOne Tower until 2005. The plaza outside is more interesting than the interior — it is home to an enormous mosaic by renowned Russian painter Marc Chagall.
+}}
+* {{see
+| name=Daley Center | alt= | url= | email=
+| address=55 W Washington St | lat=41.8839 | long=-87.6302 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Richard J. Daley Center | image=Daley Center Chicago.jpg | wikidata=Q1766475
+| content=648&nbsp;ft. The 1965 Daley Center is Chicago's principal civic center and boasts a gigantic [[Loop Art Tour|Picasso statue]] on the adjacent plaza. A true Chicago landmark, the Daley Center was featured in ''The Blues Brothers'', who drive across Daley Plaza and crash through the glass walls of the building. The Mies-esque design was ''intended'' to age visibly: the color has faded in a rust-like direction from exposure to the elements.
+}}
+* {{see
+| name=Metropolitan Correctional Center | alt= | url=https://www.bop.gov/locations/institutions/ccc/ | email=
+| address=71 W Van Buren St | lat=41.8767 | long=-87.6306 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Metropolitan Correctional Center, Chicago | image=Metropolitan Correctional Center, Chicago.JPG | wikidata=Q6825064
+| content=287&nbsp;ft. While not very tall, this 1975 brutalist structure is one of the most distinctive and curious in the Chicago skyline. As its name suggests, it is a vertical prison skyscraper and its sharp triangular shape is designed to minimize the amount of time that it takes to patrol its corridors. Its prisoners have some of the prison world's best views as their exercise yard is on top of the roof, although the narrow slits serving as windows do not allow such nice views from the cells. The prison houses male and female convicts of all security levels, waiting for transport to the courthouse nearby.
+}}
+* {{see
+| name=Crain Communications Building | alt=Diamond Bldg | url= | email=
+| address=150 N Michigan Ave | lat=41.8854 | long=-87.6248 | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia=Crain Communications Building | image=2004-07-14 1460x2600 chicago stone building.jpg | wikidata=Q2444330
+| content=582 ft. Anyone who has seen ''Adventures in Babysitting'' should immediately recognize this 1984 building, as its slanted roof (lit up at night) played a very important role in the film's climax. It's a hard building to miss, as it is just across the street from Millennium Park.
+}}
+
+====Trains====
+Although they're across the river in the [[Chicago/Near West Side|West Loop]], '''Union Station''' and '''Ogilvie/Northwestern Station''' are very much a part of the daily commute in the Loop. Union Station (1925) is a classical behemoth, lined with marble colonnades, and beautifully efficient on the inside. Ogilvie (1987), designed by Helmut Jahn, is tidy and efficient on the inside as well, with waterfalls of blue steel on the outside. If you'd like to compare a ''third'' era of Chicago transit, head over to the [[Chicago/Near South|Near South]] and check out '''Dearborn Station''' (1885), which no longer serves trains.
+
+If you're taking the elevated train around the Loop, the '''Quincy''' stop may be worth a look, as it's done up like an old-timey station, complete with vintage advertisements. You can step off the train, have a look around the platform, and get on the next train without paying again.
+
+==Do==
+[[File:Chicago theater.jpg|thumb|240px|The famous (and photogenic) Chicago Theater on State]]
+[[File:Calder flamingo.jpg|thumb|240px|A giant "flamingo" statue by Alexander Calder in front of the Federal Center]]
+In the old days, the Loop was ''the'' theater district in Chicago. Few of the originals survived the demolition wave of the 1960s, but most of the ones that did are now part of the '''Randolph Theater District'''. The '''Broadway in Chicago''' consortium stages big-budget shows there, most of which are in previews before their [[Manhattan/Theater District|Broadway]] debut (hence, the name). Tickets for hot shows are snapped up in droves, so inquire with your hotel concierge about dinner-and-a-show packages.
+
+The '''Chicago Cultural Center''' is also a theater destination — see [[Chicago/Loop#Visitor centers|above]].
+
+* {{do
+| name=The Auditorium Theatre | alt= | url=http://www.auditoriumtheatre.org | email=
+| address=50 E Congress Pkwy | lat=41.876064 | long=-87.625186 | directions=Library CTA
+| phone=+1-312-431-2389 | tollfree= | fax=
+| hours= | price=$12
+| wikipedia=Auditorium Theatre | wikidata=Q16975731
+| content=Dankmar Adler and Louis Sullivan's masterpiece. Frank Lloyd Wright, who served as an apprentice on the project, called it "The greatest room for music and opera in the world — bar none." If the current production isn't worth seeing, take a tour of this gorgeous, acoustically-perfect theater instead. Tours are available at various times and days depending on the season.
+}}
+* {{do | name=Cadillac Palace Theater | alt= | url=http://broadwayinchicago.com/planyourtrip.php#direc_palace | email= | address=151 W Randolph St | lat=41.8839 | long=-87.6325 | directions= | phone=+1-312-977-1700 (Box office) | tollfree= | fax= | hours=Hours vary | price=$27.50-77.50 | wikipedia=Cadillac Palace Theatre | wikidata=Q5016482 | content=A Broadway in Chicago outlet, this opulent theater was built in 1926 for the vaudeville circuit and is now glossed up for high-profile productions with 2,300 seats per show. ''The Producers'' and the mighty Oprah's ''The Color Purple'' both enjoyed long runs here.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{do
+| name=Chicago Symphony Orchestra | alt= | url=http://cso.org | email=
+| address=220 S Michigan Ave | lat=41.879167 | long=-87.625 | directions=Adams/Wabash CTA
+| phone=+1-312-294-3000 | tollfree= | fax=
+| hours=Box office Mon-Sat 10AM-5PM, Sun 11AM-3PM | price=Student prices can run as low as $10; tickets for CSO events start from $25, but performances by traveling artists vary
+| wikipedia=Symphony Center | wikidata=Q2154167
+| content=Home of Chicago's renowned orchestra; they spend a lot of time on the road, though, so visiting orchestras and stately jazz concerts can also be found here, as can the occasional curveball like a silent film.
+}}
+* {{do
+| name=Chicago Theater | alt= | url=https://www.msg.com/the-chicago-theatre | email=
+| address=175 N State St | lat=41.885278 | long=-87.627778 | directions=Lake CTA
+| phone=+1-312-462-6300 | tollfree=
+| hours=Box office Mon-Fri noon-6PM | price=Generally $27.50 and up. Tours available Apr-Sep Tu,Th noon and Oct-March Tu noon, also the third Sa of every month at 11AM, noon; $5
+| wikipedia=Chicago Theatre | image=Chicago Theatre blend.jpg | wikidata=Q642866
+| lastedit=2019-03-18
+| content=An old Balaban & Katz movie palace, refurbished as one of the city's premier performance venues. It hosts a wide range of events, from spoken word and stand-up comedy to jazz, gospel, and rock. Most people, however, know it for the iconic marquee out front.
+}}
+* {{do
+| name=James M. Nederlander Theatre | alt=Oriental Theater | url=https://www.broadwayinchicago.com/theatre/chicagos-james-m-nederlander-theatre/ | email=
+| address=24 W Randolph St | lat=41.884722 | long=-87.628611 | directions=
+| phone=+1-312-977-1700 (Box office) | tollfree=
+| hours=Hours vary | price=$29.50-122.50
+| wikipedia=Oriental Theatre (Chicago) | image=The Oriental Theatre in Chicago.jpg | wikidata=Q3077068
+| lastedit=2019-03-21
+| content=The Oriental Theater was once Chicago's most ornate movie palace, but this is now another Broadway in Chicago theater outlet.
+}}
+* {{do
+| name=Goodman Theater | alt= | url=http://www.goodmantheatre.org/ | email=
+| address=170 N Dearborn St | lat=41.8848 | long=-87.6299 | directions=
+| phone=+1-312-443-3800 | tollfree= | fax=
+| hours=Box office noon-5PM daily | price=Tickets vary by show, generally starting from $30, $17 children
+| wikipedia=Goodman Theatre | wikidata=Q5583472
+|lastedit=2018-11-18| content=Non-profit theater company in an extremely expensive space; they pride themselves on new works, but are better known for revivals of plays from the American theater canon. Post-show discussions with the cast are held after Wednesday and Thursday night performances.
+}}
+* {{do
+| name=CIBC Theatre | alt=Shubert Theater | url=https://www.broadwayinchicago.com/theatre/cibc-theatre/ | email=
+| address=18 W Monroe St | lat=41.8808 | long=-87.6283 | directions=
+| phone=+1-312-977-1700 (Box office) | tollfree=
+| hours=Hours vary | price=$27.50-82.50
+| wikipedia=CIBC Theatre | wikidata=Q921206
+| lastedit=2021-09-15
+| content=Another Broadway in Chicago theater. Founded in 1906 to attract a classier vaudeville crowd, it saw performances from Harry Houdini, and was run by New York theater impresario Sam Shubert for more than forty-five years. In modern times, ''Monty Python's Spamalot'' and ''High School Musical'' have played here.
+}}
+* {{do
+| name=Lyric Opera | alt= | url=http://lyricopera.org | email=
+| address=20 N Wacker Dr | lat=41.8825 | long=-87.6375 | directions=Washington/Wells CTA
+| phone=+1-312-332-2244 | tollfree= | fax=
+| hours= | price=From $31 for weekdays and $42 for weekends
+| wikipedia=Civic Opera House (Chicago) | image=Civic Opera House 060528.jpg | wikidata=Q1833594
+| content=Extraordinary productions of major operas, in the impressive Civic Opera House, overlooking the river; local legend has it that the back-story behind business magnate Samuel Insull's decision to build it was the inspiration for the opera scenes in ''Citizen Kane''. Although highly acclaimed today, there was a minor controversy among purists when they began to project English titles above the stage for non-English operas.
+}}
+* {{do
+| name=Joffrey Ballet | alt= | url=https://joffrey.org/ | email=
+| address=20 N Wacker Dr | lat=41.8825 | long=-87.6375 | directions=Washington/Wells CTA
+| phone= | tollfree= | fax=
+| hours= | price=
+| wikipedia= | image= | wikidata=Q3180342
+| content=The Civic Opera House is also home to the Joffrey Ballet, one of the premier ballet companies in the United States. They are best known for their annual performance of The Nutcracker for the Christmas season.
+}}
+
+===Events & Festivals===
+[[File:Flourish.jpg|thumb|350px|The intersection of Michigan and Adams at night]]
+
+The Loop is ground zero for Chicago festivals, and the festivals run long and large. Take note of these dates, as hotel reservations will become more difficult to find and prices will rise.
+
+* {{do
+| name=Saint Patrick's Day Parade | alt= | url= | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours= | price=
+| content=Chicago has a large Irish-American population, and it's one that punches above its weight — St Patrick's Day is a huge affair in the Windy City. The endless parade takes place on Columbus Drive along the Chicago River, which is dyed green for the occasion. The river dyeing is at 10:45AM, and the parade starts at noon. These festivities take place on the Saturday ''before'' the holiday.
+}}
+* {{do
+| name=Gospel Fest | url=http://www.cityofchicago.org/city/en/depts/dca/supp_info/chicago_gospel_musicfestival.html | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree= | fax=
+| hours=11AM-9PM | price=
+| content=The world's biggest free outdoor gospel festival is in Grant Park! Like the Blues Fest, the performers are a combination of national and local acts. Chicago has a thriving gospel scene and this is one of the best ways to experience it for the uninitiated.
+}}
+* {{do | name=Blues Fest | url=http://www.cityofchicago.org/city/en/depts/dca/supp_info/chicago_blues_festival.html/ | email= | address= | lat= | long= | directions= | phone=+1-312-744-3315 | tollfree= | fax= | hours=11AM-9:30PM | price= | content=Top national and local blues musicians perform all day long throughout the festival just a couple miles from where modern blues was born. This is the world's premiere blues festival, and the list of greats who have performed here (like Albert King, B.B. King, Buddy Guy, Chuck Berry, Etta James, John Lee Hooker, Memphis Slim, Stevie Ray Vaughan, Willie Dixon) gets more impressive each successive year. Admission is free and the performances are spread out across six stages throughout Grant Park.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+* {{do
+| name=Taste of Chicago | alt= | url=https://www.chicago.gov/city/en/depts/dca/supp_info/taste_of_chicago.html | email=
+| address= | lat= | long= | directions=
+| phone=+1-312-744-3315 | tollfree=
+| hours=11AM-9PM | price=
+| lastedit=2019-03-21
+| content=An outdoor showcase of Chicago restaurants, vendors, and performers, plus big name concerts. The specifics of the scheme vary from year to year, but generally, you buy a roll of tickets and then trade in those tickets for beer, drinks, food, and desserts. It's a great chance to sample the range of [[Chicago#Eat|Chicago cuisine]] (at steeper prices). Also a great opportunity to watch Independence Day fireworks from the park and lakefront, but beware: it gets ''crowded''.
+}}
+* {{do
+| name=Grant Park Music Festival | alt=Grant Park Symphony Orchestra | url=http://www.grantparkmusicfestival.com | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree=
+| hours=6:30PM–8PM | price=
+| content=Chicago is spoiled for free music in the summer – the excellent Grant Park Symphony Orchestra plays in Millennium Park's Pritzker Pavilion about three times per week June–August, usually W,F Sa. The symphony is hardly the only free show at the Pritzker Pavilion, though, and it's worth walking by on any night around 6:30PM to see if any other classical, dance, etc. performances are running.
+}}
+* {{do
+| name=Lollapalooza | alt= | url=http://lollapalooza.com | email=
+| address= | lat= | long= | directions=
+| phone= | tollfree=+1-888-512-7469 | fax=
+| hours= | price=$80 one day, $165/$195 early/late three days, but they sell out within ~40 minutes of going on sale
+| content=Formerly a traveling tour, Lollapalooza has now found a permanent location in Chicago and grown quite a bit. It's a ''massive'' three day collection of popular and lesser-known national and local rock and hip hop bands.
+}}
+* {{do | name=Jazz Fest | url=http://jazzinchicago.org/jazzfest/ | email= | address= | lat= | long= | directions= | phone= | tollfree= | fax= | hours= | price= | content=The great Chicago Jazz Festival was inaugurated in 1974 just weeks after Duke Ellington's death to commemorate his life's work, and has since become one of the world's largest annual jazz festivals, pulling some of the biggest names in the jazz world each year. And this one is free. If you have the means, you might want to come earlier in the week — there are usually a host of jazz-related events in the run up to the festival.
+}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}
+

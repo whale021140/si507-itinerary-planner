@@ -1,0 +1,5 @@
+mwparserfromhell>=0.6
+pytest>=8
+streamlit>=1.40
+pandas>=2.0
+pydeck>=0.9

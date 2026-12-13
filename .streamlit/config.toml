@@ -1,0 +1,20 @@
+# Colours from Chicago's own wayfinding: the flag's lake blue and star red, on white.
+[theme]
+base = "light"
+primaryColor = "#C8102E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF6FA"
+textColor = "#1D2B3A"
+linkColor = "#1F6F9E"
+borderColor = "#D3E2EB"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87,700&display=swap, sans-serif"
+headingFontWeights = 700
+baseRadius = "6px"
+
+[theme.sidebar]
+backgroundColor = "#EEF6FA"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"
