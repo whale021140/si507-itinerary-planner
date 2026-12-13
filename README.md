@@ -1,5 +1,7 @@
 # Interest-aware itinerary planner (SI 507 capstone)
 
+By Leyi Chen (leyic), SI 507, Fall 2026.
+
 Pick which Chicago attractions to visit, and in what order, so that a day is worth as much as possible to you
 without running over the hours you have. Attractions come from Wikivoyage and Wikidata; the exact planner is
 backtracking with pruning, compared against a greedy heuristic. Details: [SPEC.md](SPEC.md). Measurements:
